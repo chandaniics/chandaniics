@@ -1,16 +1,56 @@
-## Hi there 👋
+# Hi, I'm Chandani Singh 👋
 
-<!--
-**chandaniics/chandaniics** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 TYBSc Computer Science Student at KC College, Mumbai
 
-Here are some ideas to get you started:
+🔐 Aspiring Cybersecurity Professional
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Areas of Interest
+
+* Cybersecurity
+* Network Security
+* Linux Systems
+* Python Automation
+* IT Infrastructure
+
+## Technical Skills
+
+### Cybersecurity & Networking
+
+* Network Fundamentals
+* TCP/IP
+* DNS
+* HTTP/HTTPS
+
+### Programming
+
+* Python
+* JavaScript
+
+### Web Development
+
+* HTML
+* CSS
+
+### Tools
+
+* Linux
+* Git
+* GitHub
+* VS Code
+
+## Featured Projects
+
+### SecurePass
+
+Cybersecurity-focused password generator with password strength analysis and secure password generation.
+
+### Lilypad
+
+Productivity web application featuring task management, progress tracking, dark mode and responsive design.
+
+## Currently Learning
+
+* Cybersecurity Fundamentals
+* Linux Administration
+* Network Security
+* Python Automation
