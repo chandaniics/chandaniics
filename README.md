@@ -2,55 +2,27 @@
 
 🎓 TYBSc Computer Science Student at KC College, Mumbai
 
-🔐 Aspiring Cybersecurity Professional
+🔐 Interested in Cybersecurity, Network Security, Linux Systems, and Python
 
-## Areas of Interest
-
-* Cybersecurity
-* Network Security
-* Linux Systems
-* Python Automation
-* IT Infrastructure
-
-## Technical Skills
-
-### Cybersecurity & Networking
-
-* Network Fundamentals
-* TCP/IP
-* DNS
-* HTTP/HTTPS
-
-### Programming
-
-* Python
-* JavaScript
-
-### Web Development
-
-* HTML
-* CSS
-
-### Tools
-
-* Linux
-* Git
-* GitHub
-* VS Code
+🛠️ Building security-focused projects while developing practical skills in cybersecurity, networking, and web technologies
 
 ## Featured Projects
 
+### CipherCheck
+
+Cybersecurity-focused password analysis platform built with Flask, Python, HTML, CSS, and JavaScript.
+
 ### SecurePass
 
-Cybersecurity-focused password generator with password strength analysis and secure password generation.
+Secure password generator with password strength analysis and cybersecurity-inspired design.
 
 ### Lilypad
 
-Productivity web application featuring task management, progress tracking, dark mode and responsive design.
+Modern productivity web application featuring task management, progress tracking, and responsive design.
 
 ## Currently Learning
 
 * Cybersecurity Fundamentals
 * Linux Administration
 * Network Security
-* Python Automation
+* Python Development
